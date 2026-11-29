@@ -16,6 +16,7 @@ OC.L10N.register(
     "Upload" : "Upload",
     "Cancel" : "Cancel",
     "Choose" : "Kies",
+    "You are offline" : "Je bent offline",
     "Available offline" : "Offline beschikbaar",
     "Download" : "Download",
     "Close" : "Sluiten",
