@@ -26,6 +26,7 @@ OC.L10N.register(
     "Loading album list…" : "Albumlijst laden…",
     "No album available. You will need to upload them from the Android app Souvenirs (https://github.com/zorgluf/souvenirs-android)." : "Geen album beschikbaar. Je moet ze uploaden vanuit de Android-app Souvenirs (https://github.com/zorgluf/souvenirs-android).",
     "New album" : "Nieuw album",
+    "Album name" : "Albumnaam",
     "Date" : "Datum",
     "Create" : "Creëer",
     "Save" : "Save",
