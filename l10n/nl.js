@@ -32,6 +32,7 @@ OC.L10N.register(
     "Save" : "Save",
     "Slideshow speed" : "Diavoorstelling snelheid",
     "Click to download album in a zip file." : "Klik om het album in een zip-bestand te downloaden.",
+    "Saving changes…" : "Wijzigingen opslaan…",
     "Server" : "Server",
     "Apply" : "Pas toe",
     "Synchronized" : "Gesynchroniseerd",
