@@ -212,7 +212,7 @@ OC.L10N.register(
     "Shown framed in their tile. Click a photo to see it full size." : "Hier in ihrem Rahmen abgebildet. Zum Vergrößern auf ein Foto klicken.",
     "360° panoramas" : "360°-Panoramen",
     "JPEG with Photo Sphere metadata" : "JPEG mit Photo-Sphere-Metadaten",
-    "Panoramas added from the Android app are recognized automatically: they slowly turn by themselves, you can drag inside to look around, and a click opens the interactive viewer." : "Panoramen, die über die Android-App hinzugefügt wurden, werden automatisch erkannt: Sie drehen sich langsam von selbst, man kann den Mauszeiger hineinziehen, um sich umzusehen, und mit einem Klick öffnet sich der interaktive Betrachter.",
+    "Panoramas added from the Android app are recognized automatically: they slowly turn by themselves, you can drag inside to look around, and a click opens the interactive viewer." : "Panoramen, die über die Android-App hinzugefügt wurden, werden automatisch erkannt: sie drehen sich langsam von selbst, man kann den Mauszeiger hineinziehen, um sich umzusehen, und mit einem Klick öffnet sich der interaktive Betrachter.",
     "Videos" : "Videos",
     "Videos play in a loop in their tile while the page is displayed. Click one to open it in a large player with sound and controls." : "Videos werden in ihrer Kachel in einer Endlosschleife abgespielt, solange die Seite angezeigt wird. Mit einem Klick auf eine Kachel wird das Video in einem großen Player mit Ton und Steuerelementen geöffnet.",
     "Audio" : "Audio",
