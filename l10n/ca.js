@@ -23,6 +23,8 @@ OC.L10N.register(
     "Date" : "Data",
     "Create" : "Crea",
     "Save" : "Desa",
+    "Expires on" : "Caduca el",
+    "Saving changes…" : "S'estan desant els canvis…",
     "Server" : "Servidor",
     "Apply" : "Aplica",
     "Synchronized" : "Sincronitzat",
