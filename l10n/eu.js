@@ -4,6 +4,7 @@ OC.L10N.register(
     "Souvenirs" : "Oroigarriak",
     "or" : "edo",
     "Android app" : "Android aplikazioa",
+    "Structure" : "Egitura",
     "Media" : "Media",
     "Offline" : "Lineaz kanpo",
     "Shortcuts" : "Lasterbideak",

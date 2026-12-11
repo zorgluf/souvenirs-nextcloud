@@ -40,6 +40,7 @@ OC.L10N.register(
     "Remove" : "Verwijderen",
     "Add media" : "Media toevoegen",
     "Change layout" : "Wijzig opmaak",
+    "Drag to move" : "Slepen om te verplaatsen",
     "Remove image" : "Afbeelding verwijderen",
     "Photos and videos" : "Foto's en video's",
     "Photos" : "Foto's",
