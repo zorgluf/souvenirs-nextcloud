@@ -4,6 +4,7 @@ OC.L10N.register(
     "Souvenirs" : "Souvenirs",
     "or" : "of",
     "Android app" : "Android app",
+    "Structure" : "Structuur",
     "Media" : "Media",
     "Offline" : "Offline",
     "Shortcuts" : "Snelkoppelingen",
