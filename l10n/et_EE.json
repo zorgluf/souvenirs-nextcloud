@@ -2,6 +2,8 @@
     "Souvenirs" : "Meenutused",
     "Create, Display and Share \"old school\" albums for your photos, videos and panoramics, on your Nextcloud server." : "Koosta, vaata ja jaga oma Nextcloud-serveris „vanakooli“ albumeid oma fotodest, videotest ja panoraamfotodest.",
     "or" : "või",
+    "Working without a connection" : "Töö ilma võrguühenduseta",
+    "Albums can be viewed and edited offline. Changes are kept on this device and sent to the server when the connection is back." : "Albumeid saad vaadata ja muuta ka ilma toimiva võrguühenduseta. Muudatused salvestuvad seadmes ja edastatakse serverisse ühenduse taastumisel.",
     "Keyboard and gestures" : "Klahvistik ja viipamised",
     "Shortcuts are ignored while you type in a text or a form field." : "Kiirklahvid ei toimi sisestamisel tekstiväljale või vormiväljale.",
     "Project page" : "Projektileht",

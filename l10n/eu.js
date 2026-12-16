@@ -17,6 +17,7 @@ OC.L10N.register(
     "Upload" : "Igo",
     "Cancel" : "Cancel",
     "Choose" : "Aukeratu",
+    "You are offline" : "Lineaz kanpo zaude",
     "Available offline" : "Offline erabilgarr",
     "Download" : "Deskargatu",
     "Close" : "Itxi",
