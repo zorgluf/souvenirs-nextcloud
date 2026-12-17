@@ -10,6 +10,7 @@ OC.L10N.register(
     "Shortcuts" : "Lasterbideak",
     "Album" : "Albuma",
     "Page" : "Orria",
+    "Tile" : "Lauza",
     "Editing" : "Edizioa",
     "Slideshow" : "Diapositiba-aurkezpena",
     "Fullscreen" : "Pantaila osoa",
