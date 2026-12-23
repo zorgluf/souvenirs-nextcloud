@@ -1,0 +1,19 @@
+OC.L10N.register(
+    "souvenirs",
+    {
+    "All files" : "Semua fail",
+    "Upload" : "Muat naik",
+    "Cancel" : "Cancel",
+    "Choose" : "Pilih",
+    "Download" : "Muat turun",
+    "Close" : "Tutup",
+    "Confirm" : "Sahkan",
+    "Date" : "Tarikh",
+    "Create" : "Buat",
+    "Save" : "Save",
+    "Apply" : "Guna",
+    "Log in" : "Log masuk",
+    "Videos" : "Video",
+    "Audio" : "Audio"
+},
+"nplurals=1; plural=0;");
