@@ -9,6 +9,7 @@ OC.L10N.register(
     "Album" : "Àlbum",
     "Page" : "Pàgina",
     "Editing" : "Edició",
+    "Slideshow" : "Presentació de diapositives",
     "Fullscreen" : "Pantalla completa",
     "All files" : "Tots els fitxers",
     "Upload" : "Puja",
