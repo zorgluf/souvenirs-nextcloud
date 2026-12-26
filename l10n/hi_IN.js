@@ -15,6 +15,7 @@ OC.L10N.register(
     "Log in" : "लॉग इन करें",
     "Remove" : "हटाएँ",
     "Videos" : "वीडियो",
-    "Audio" : "ऑडियो"
+    "Audio" : "ऑडियो",
+    "Text" : "टेक्स्ट"
 },
 "nplurals=2; plural=(n != 1);");

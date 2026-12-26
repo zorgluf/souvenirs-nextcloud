@@ -14,6 +14,7 @@ OC.L10N.register(
     "Apply" : "Guna",
     "Log in" : "Log masuk",
     "Videos" : "Video",
-    "Audio" : "Audio"
+    "Audio" : "Audio",
+    "Text" : "Teks"
 },
 "nplurals=1; plural=0;");

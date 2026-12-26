@@ -9,11 +9,13 @@ OC.L10N.register(
     "Download" : "Discargar",
     "Close" : "Clauder",
     "Confirm" : "Confirmar",
+    "Date" : "Data",
     "Save" : "Save",
     "Server" : "Servitor",
     "Apply" : "Applicar",
     "Log in" : "Aperir session",
     "Remove image" : "Remover imagine",
-    "Audio" : "Audio"
+    "Audio" : "Audio",
+    "Text" : "Texto"
 },
 "nplurals=2; plural=(n != 1);");
