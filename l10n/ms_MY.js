@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "All files" : "Semua fail",
     "Upload" : "Muat naik",
     "Cancel" : "Cancel",

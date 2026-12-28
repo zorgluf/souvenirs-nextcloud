@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "All files" : "සියලුම ගොනු",
     "Upload" : "උඩුගත",
     "Cancel" : "Cancel",

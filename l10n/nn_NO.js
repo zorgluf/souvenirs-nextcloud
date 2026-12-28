@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Page" : "Side",
     "All files" : "Alle filer",
     "Upload" : "Last opp",

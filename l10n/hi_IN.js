@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "All files" : "सभी फ़ाइलें",
     "Cancel" : "Cancel",
     "Choose" : "चुनें",

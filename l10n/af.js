@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Android app" : "Android-toep",
     "Upload" : "Oplaai",
     "Cancel" : "Cancel",

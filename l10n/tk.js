@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Media" : "Mediýa",
     "All files" : "Ähli faýllar",
     "Upload" : "Ýüklemek",

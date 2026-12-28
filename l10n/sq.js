@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Android app" : "Aplikacion Android",
     "Page" : "Faqe",
     "Fullscreen" : "I gjithë ekrani",

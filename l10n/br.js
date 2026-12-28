@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Android app" : "Meziant Android",
     "All files" : "An holl restroù",
     "Upload" : "Enporzhiañ",

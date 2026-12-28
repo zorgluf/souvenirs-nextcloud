@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Android app" : "Android proqramı",
     "Slideshow" : "Slayd şou",
     "All files" : "Bütün fayllar",

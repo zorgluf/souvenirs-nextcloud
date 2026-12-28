@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Android app" : "Application Android",
     "Fullscreen" : "Schermo plen",
     "All files" : "Tote files",

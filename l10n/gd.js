@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Media" : "Meadhanan",
     "Fullscreen" : "Làn-sgrìn",
     "All files" : "Na h-uile faidhle",

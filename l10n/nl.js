@@ -124,7 +124,7 @@ OC.L10N.register(
     "Start slideshow ( )" : "Diavoorstelling starten ( )",
     "Stop slideshow ( )" : "Diavoorstelling stoppen ( )",
     "Slideshow speed" : "Snelheid van diavoorstelling",
-    "Click to download album in a zip file." : "Klik om het album in een zip-bestand te downloaden.",
+    "Click to download album in a zip file." : "Klik om het album in een zipbestand te downloaden.",
     "Edit (E)" : "Bewerken (E)",
     "Finish editing (E)" : "Bewerken voltooien (E)",
     "Add page" : "Pagina toevoegen",

@@ -1,6 +1,7 @@
 OC.L10N.register(
     "souvenirs",
     {
+    "or" : "or",
     "Android app" : "Android-App",
     "Media" : "Medien",
     "Offline" : "Offline",

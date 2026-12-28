@@ -29,6 +29,7 @@ OC.L10N.register(
     "Click to download album in a zip file." : "Кликване/щракване/ за изтегляне на албума в zip файл.",
     "Server" : "Сървър",
     "Apply" : "Приложи",
+    "Log in" : "Log in",
     "Remove" : "Премахване",
     "Change layout" : "Промени разположението",
     "Remove image" : "Премахни изображението",
