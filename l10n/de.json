@@ -95,7 +95,7 @@
     "_%n album has changes waiting to be sent._::_%n albums have changes waiting to be sent._" : ["%n Album hat noch nicht gesendete Änderungen.","%n Alben haben noch nicht gesendete Änderungen."],
     "Total kept offline: {size}" : "Insgesamt offline gespeichert: {size}",
     "{used} used of the {quota} this browser grants to this site" : "{used} von {quota} belegt, die dieser Browser dieser Website zur Verfügung stellt",
-    "Loading album list…" : "Lade Alben-Liste…",
+    "Loading album list…" : "Lade Alben-Liste …",
     "No album available. You will need to upload them from the Android app Souvenirs (https://github.com/zorgluf/souvenirs-android)." : "Kein Album verfügbar. Du musst Alben über die Android-App Souvenirs (https://github.com/zorgluf/souvenirs-android) hochladen.",
     "New album" : "Neues Album",
     "Edit album" : "Album bearbeiten",

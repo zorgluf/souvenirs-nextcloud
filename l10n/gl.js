@@ -38,6 +38,7 @@ OC.L10N.register(
     "Synchronized" : "Sincronizado",
     "Log in" : "Acceder",
     "Remove" : "Retirar",
+    "Add media" : "Engadir contido multimedia",
     "Change layout" : "Cambiar o deseño",
     "Drag to move" : "Arrastrar para mover",
     "Remove image" : "Retirar a imaxe",
